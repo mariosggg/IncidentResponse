@@ -2,7 +2,7 @@
 
 <p align="center">
 
-**Interactive dashboard for exploring cybercrime complaints and reported financial losses**
+**An interactive data analytics dashboard for exploring cybercrime complaints, financial losses, geographic patterns, and trends over time.**
 
 <br><br>
 
